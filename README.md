@@ -1,16 +1,32 @@
-## Hi there 👋
+# Olá, eu sou o Christian Aharon de Oliveira! 👋
 
-<!--
-**chr1xz7/chr1xz7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de Ciência da Computação e apaixonado por tecnologia e desenvolvimento de software. Atualmente, estou focado em aprimorar minha lógica de programação, dominar a linguagem C e expandir meus conhecimentos na área.
 
-Here are some ideas to get you started:
+- 🎓 Graduando em Ciência da Computação.
+- 💻 Atualmente estudando: Estrutura de dados, lógica e aprofundamento na linguagem C.
+- 🌐 Praticando conversação em inglês para desenvolvimento profissional.
+- ⚡ Curiosidade: Nas horas vagas, gosto de treinar pesado na academia e jogar alguns jogos eletrônicos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tecnologias e Ferramentas
+
+Aqui estão as principais ferramentas e linguagens que utilizo e estou estudando:
+
+- **Linguagens:** C, Python
+- **Ferramentas e Ambientes:** VS Code, GitHub
+---
+
+### 📊 Estatísticas do GitHub
+
+![Status do GitHub](https://github-readme-stats.vercel.app/api?username=chr1xz7&show_icons=true&theme=dracula&include_all_commits=true&count_private=true)
+
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=chr1xz7&layout=compact&theme=dracula)
+
+---
+
+### 📬 Como me encontrar
+
+- **LinkedIn:** [Christian Aharon] (www.linkedin.com/in/christian-aharonoliveira-dev)
+- **E-mail:** aquachris1234@gmail.com
+-
