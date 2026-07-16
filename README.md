@@ -18,16 +18,14 @@ Aqui estão as principais ferramentas e linguagens que utilizo e estou estudando
 ---
 
 ### 📊 Estatísticas do GitHub
-
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=chr1xz7&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" alt="Status do GitHub" height="180em" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chr1xz7&layout=compact&theme=dracula" alt="Linguagens mais usadas" height="180em" />
+  <img src="https://github-readme-stats.shion.dev/api?username=chr1xz7&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" alt="Status do GitHub" height="180em" />
+  
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=chr1xz7&layout=compact&theme=dracula" alt="Linguagens mais usadas" height="180em" />
 </p>
-
 ---
 
 ### 📬 Como me encontrar
 
 - **LinkedIn:** [Christian Aharon] (www.linkedin.com/in/christian-aharonoliveira-dev)
 - **E-mail:** aquachris1234@gmail.com
--
